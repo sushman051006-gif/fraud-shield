@@ -1,0 +1,66 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (360px -> 1440px+)
+   ========================================================================== */
+@media (min-width: 560px) {
+  .summary-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 640px) {
+  .channel-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 720px) {
+  .advice-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cards-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .privacy-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 760px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 768px) {
+  .glass-card {
+    padding: 30px;
+  }
+}
+
+@media (min-width: 820px) {
+  .results-top-grid {
+    grid-template-columns: 320px 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero {
+    padding: 64px 0 44px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 48px;
+  }
+}
+
+@media (min-width: 960px) {
+  .nav-links {
+    display: flex;
+  }
+  .mobile-menu-btn {
+    display: none;
+  }
+  .mobile-drawer {
+    display: none !important;
+  }
+}
